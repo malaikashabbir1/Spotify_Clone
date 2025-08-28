@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="project style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- kisi parent folder main jana ho to ("./foldername/picture name" )-->
+    <link rel="icon" href="logo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+</head>
+<body>
+    <div class="main">
+        <div class="side_bar">
+            <div class="nav">
+                <div class="nav_option" style="opacity: 1;" >
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav_option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+            <div class="library">
+                <div class="options nav_option">
+                    <div class="library_option" >
+                        <img src="pictures/library_icon.png">
+                        <a href="#">Library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="boxes">
+                    <p class="box-p1">Create your first playlist</p>
+                    <p class="box-p2">It's easy, we'll help you</p>
+                    <button class="badge">
+                        Create playlist
+                    </button>
+                </div>
+                <div class="boxes">
+                    <p class="box-p1">Let's find some podscasts to follow</p>
+                    <p class="box-p2">We'll keep you updated one new episodes</p>
+                    <button class="badge"> Browse podcast</button>
+                </div>
+            </div>
+        </div>
+        <div class="main_content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                    <img src="pictures/backward_icon.png">
+                    <img src="pictures/forward_icon.png" class="hide">
+                </div>
+                <div class="sticky-nav-options">
+                    <button class="badge nav-options hide"> Explore Premium</button>
+                    <button class="badge nav-options dark-badge"> <i class="fa-regular fa-circle-down"></i>  Install App </button>
+                    <i class="fa-regular fa-user nav-options"></i>
+                </div>
+            </div>
+            <div class="cards">
+                <h2>Recently Played</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="pictures/card1img.jpeg" alt="card1" class="card-image">
+                        <p class="card-title"> Top 50-Global</p>
+                        <p class="card-info">Your daily update of the most played...  </p>
+                    </div>
+                </div>
+                <br>
+                <h2>Trending now near you</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="pictures/card2img.jpeg" alt="card2" class="card-image">
+                        <p class="card-title"> Mahiye Jinna Sohna</p>
+                        <p class="card-info">Darshan Rawal</p>
+                    </div>
+                    <div class="card">
+                        <img src="pictures/card3img.jpeg" alt="card3" class="card-image">
+                        <p class="card-title"> Afreen Afreen</p>
+                        <p class="card-info">Rahat Fateh Ali Khan</p>
+                    </div>
+                    <div class="card">
+                        <img src="pictures/card4img.jpeg" alt="card4" class="card-image">
+                        <p class="card-title"> Naa Ready</p>
+                        <p class="card-info"> Anirudh Ravichandar</p>
+                    </div>
+                </div>
+                <br>
+                <h2>Featured Charts</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="pictures/card5img.jpeg" alt="card5" class="card-image">
+                        <p class="card-title"> Top Song-Global</p>
+                        <p class="card-info">Your weekly update of the most played...  </p>
+                    </div>
+                    <div class="card">
+                        <img src="pictures/card6img.jpeg" alt="card6" class="card-image">
+                        <p class="card-title"> Top Song-India</p>
+                        <p class="card-info">Your weekly update of the most played...  </p>
+                    </div>
+                    <div class="card">
+                        <img src="pictures/card1img.jpeg" alt="card1" class="card-image">
+                        <p class="card-title"> Top 50-Global</p>
+                        <p class="card-info">Your daily update of the most played...  </p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div>
+        <div class="music_player">
+            <div class="album">
+                <div class="photo">
+                    <img src="pictures/daylight.jfif" alt="albumphoto" class="albumphoto">
+                    <div class="album-info" >
+                        <p style="margin-bottom:-1rem">Daylight </p>
+                        <p style="opacity:0.7">David Kushner</p>
+                    </div>
+                   
+                </div>
+                <div class="album-icon">
+                    <img src="pictures/album_icon1.png" alt="icon" style="height:1.5rem; width:1.5rem">
+                    <img src="pictures/album_icon2.png" alt="icon">
+                </div>
+            </div>
+            <div class="player">
+                <div class="player-control">
+                    <img src="pictures/player_icon1.png" class="player-control-icon"> 
+                    <img src="pictures/player_icon2.png" class="player-control-icon">
+                    <img src="pictures/player_icon3.png" class="player-control-icon" style=" opacity:1; height: 2rem ;">
+                    <img src="pictures/player_icon4.png" class="player-control-icon">
+                    <img src="pictures/player_icon5.png" class="player-control-icon">
+                </div>
+                <div class="playback-bar">
+                    <span class="curr-time">0:56</span>
+                    <input type="range" min="0" max="100" class="progress-bar">
+                    <span class="tot-time"> 3:34</span>
+                </div>
+            </div>
+            <div class="controls">
+                <div class="control-icons">
+                    <img src="pictures/controls_icon1.png" alt="control 1" class="control-images">
+                    <img src="pictures/controld_icon2.png" alt="control 2" class="control-images">
+                    <img src="pictures/controls_icon3.png" alt="control 3" class="control-images middle-icons" >
+                    <img src="pictures/controls_icon4.png" alt="control 4" class="control-images middle-icons" >
+                    <img src="pictures/controls_icon5.png" alt="control 5" class="control-images">
+                    <input type="range" min="0" max="100" step="10" class="sound-range" >
+                </div>
+                
+            </div>
+        </div>
+    </div> 
+
+</body>
+</html>
